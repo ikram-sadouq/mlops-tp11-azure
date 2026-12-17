@@ -7,3 +7,4 @@ mlruns/
 sorties/
 # Python
 __pycache__/
+local/model/
